@@ -1,0 +1,9 @@
+{
+  "2026-07-30": [
+    {"beverage":"Americano","shotCount":1,"volumeMl":100,"timestampEpochSeconds":1785387600},
+    {"beverage":"Monster","shotCount":1,"volumeMl":500,"timestampEpochSeconds":1785394800},
+    {"beverage":"Espresso","shotCount":1,"volumeMl":80,"timestampEpochSeconds":1785405600},
+    {"beverage":"Espresso","shotCount":1,"volumeMl":12,"timestampEpochSeconds":1785405600},
+    {"beverage":"RedBull","shotCount":1,"volumeMl":250,"timestampEpochSeconds":1785405600}
+  ]
+}

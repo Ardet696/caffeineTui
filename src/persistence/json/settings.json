@@ -1,0 +1,10 @@
+{
+  "trackingPeriod":"Daily",
+  "visibleBeverages":{
+    "Espresso":true,
+    "Americano":true,
+    "Tea":false,
+    "RedBull":true,
+    "Monster":false
+  }
+}
